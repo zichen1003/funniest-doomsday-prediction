@@ -10,8 +10,8 @@ Standard library only, no network, fully deterministic.
 import os
 
 PREDICTION = (
-    "The world ends on February 29, 2028, when leap day, "
-    "the calendar's unpaid intern, finally quits and takes "
+    "The world ends on February 29, 2028, when leap day "
+    "\u2014 the calendar's unpaid intern \u2014 finally quits and takes "
     "February with it."
 )
 
